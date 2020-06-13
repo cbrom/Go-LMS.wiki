@@ -1,0 +1,1 @@
+![UML diagram](https://github.com/cbrom/Go-LMS/blob/dev/docs/assets/go-lms-uml.png)
